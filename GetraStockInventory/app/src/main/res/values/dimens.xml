@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_margin">16dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_radius">8dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="table_row_height">52dp</dimen>
+    <dimen name="col_row_num">36dp</dimen>
+    <dimen name="col_barcode">130dp</dimen>
+    <dimen name="col_art_num">90dp</dimen>
+    <dimen name="col_qty">48dp</dimen>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Barcode icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,20 L10,88 L18,88 L18,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,20 L22,88 L26,88 L26,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,20 L30,88 L38,88 L38,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,20 L42,88 L46,88 L46,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,20 L50,88 L54,88 L54,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,20 L58,88 L66,88 L66,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,20 L70,88 L74,88 L74,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,20 L78,88 L82,88 L82,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M86,20 L86,88 L90,88 L90,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M94,20 L94,88 L98,88 L98,20 Z" />
+
+</vector>

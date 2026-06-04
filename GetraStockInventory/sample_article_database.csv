@@ -1,0 +1,23 @@
+Barcode,ArticleNumber,Description,Unit,Category
+8712345678901,ART-001,Bolt M6x20 Zinc,PC,Fasteners
+8712345678902,ART-002,Bolt M8x30 Zinc,PC,Fasteners
+8712345678903,ART-003,Nut M6 Zinc,PC,Fasteners
+8712345678904,ART-004,Nut M8 Zinc,PC,Fasteners
+8712345678905,ART-005,Washer M6,PC,Fasteners
+5412345000016,CAB-001,Cable Tie 200mm Black,PC,Cables
+5412345000023,CAB-002,Cable Tie 300mm Black,PC,Cables
+5412345000030,CAB-003,Cable Tie 200mm White,PC,Cables
+4006381333931,ELE-001,Toggle Switch SPDT,PC,Electrical
+4006381333948,ELE-002,Push Button NO 22mm,PC,Electrical
+4006381333955,ELE-003,Circuit Breaker 16A,PC,Electrical
+3528700000123,PNE-001,Pneumatic Fitting 6mm Push-in,PC,Pneumatics
+3528700000130,PNE-002,Pneumatic Fitting 8mm Push-in,PC,Pneumatics
+3528700000147,PNE-003,Air Hose 6mm per meter,M,Pneumatics
+6001234567890,HYD-001,Hydraulic Hose DN6,M,Hydraulics
+6001234567891,HYD-002,Hydraulic Fitting BSP 1/4,PC,Hydraulics
+9876543210123,BRG-001,Ball Bearing 6204-2RS,PC,Bearings
+9876543210130,BRG-002,Ball Bearing 6205-2RS,PC,Bearings
+9876543210147,BRG-003,Deep Groove Bearing 6206,PC,Bearings
+1234567890123,SEA-001,O-Ring 50x3 NBR,PC,Seals
+1234567890130,SEA-002,O-Ring 60x3 NBR,PC,Seals
+1234567890147,SEA-003,Shaft Seal 25x40x7,PC,Seals

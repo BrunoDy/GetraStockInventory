@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Getra Stock Inventory</string>
+    <string name="scan_barcode">Scan Barcode</string>
+    <string name="complete_inventory">Complete</string>
+    <string name="new_session">New Session</string>
+    <string name="import_database">Import Article Database</string>
+    <string name="settings">Settings</string>
+    <string name="history">History</string>
+    <string name="barcode">Barcode</string>
+    <string name="article_number">Art. No.</string>
+    <string name="description">Description</string>
+    <string name="quantity">Qty</string>
+    <string name="manual_barcode_hint">Manual entry / Bluetooth scanner…</string>
+    <string name="no_items">No items scanned yet.\nScan a barcode to start.</string>
+    <string name="email_recipient_hint">recipient@company.com</string>
+    <string name="exact_globe_path_hint">Export path (optional)</string>
+</resources>
